@@ -1,39 +1,104 @@
-*{
-    margin:0;
-    padding:0;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #000;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-body h1{
-    text-align:center;
-    color:white;
+h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
 }
-body{
-    background-color:black;
+.whole-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 }
-.btn-container{
-  display:flex;
-  height:400px;
-    width:40%;
-    padding-left:250px;
-}
-.btn-container #play-celesta{
-    width:70%;
-    height:30px;
-    padding:2px
-}
-.btn-container button{
-    padding: 10px;
-    margin:10px;
-}
-#play-celesta{
-    text-align: center;
-    background-color:goldenrod;
-    color:beige;
-    padding-right:40%;
-}
-/* .whole-container{
-    display:flex;
-    justify-content: center;
-    align-items: center;
-} */
 
+.btn-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Main Play button */
+#play-celesta {
+  width: 200px;
+  height: 40px;
+  background-color: goldenrod;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+#play-celesta:hover {
+  background-color: #ffcc33;
+  color: #000;
+}
+.button {
+  width: 60px;
+  height: 200px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background-color: white;
+  color: #000;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button#b, 
+.button#c,
+.button#d,
+.button#f,
+.button#g,
+.button#a {
+  background-color: black;
+  color: white;
+  height: 120px;
+  margin-top: -120px;
+  z-index: 2;
+  position: relative;
+}
+
+.button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.5);
+}
+
+
+@media (max-width: 768px) {
+  .btn-container {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .button {
+    width: 40px;
+    height: 150px;
+  }
+
+  #play-celesta {
+    width: 150px;
+  }
+}
