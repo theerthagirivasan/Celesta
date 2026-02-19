@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body h1{
+    text-align:center;
+    color:white;
+}
+body{
+    background-color:black;
+}
+.btn-container{
+  display:flex;
+  height:400px;
+    width:40%;
+    padding-left:250px;
+}
+.btn-container #play-celesta{
+    width:70%;
+    height:30px;
+    padding:2px
+}
+.btn-container button{
+    padding: 10px;
+    margin:10px;
+}
+#play-celesta{
+    text-align: center;
+    background-color:goldenrod;
+    color:beige;
+    padding-right:40%;
+}
+/* .whole-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+} */
+
